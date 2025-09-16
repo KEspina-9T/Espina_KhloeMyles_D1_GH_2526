@@ -1,0 +1,68 @@
+body {
+    font-family: Crimson text;
+    background-color: #f5ebe0;
+    color: #000000;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    text-align: center;
+
+}
+
+.container {
+    text-align: center;
+    padding: 30px;
+    background-color: #e3d5ca;
+    color: #685a48;
+    border-radius: 20px;
+}
+
+.container1 {
+    margin-left: 10%;
+    margin-right: 10%;
+    width: 80%;
+    text-align: center;
+}
+
+.container2 {
+    text-align: center;
+}
+
+.trapezoid-img {
+    max-width: 300px;
+    width: 100%;
+    margin: 20px auto;
+    display: block;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    border: 3px solid #e3d5ca;
+}
+
+.btn {
+    background-color: #937f6c;
+
+}
+
+.footer {
+    background-color: #d6ccc2;
+    color: #937f6c;
+    text-align: center;
+    padding: 10px 0;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    font-weight: bold;
+    left: 0;
+}
+
+.footer a {
+    color: #fff1e2;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.footer a:hover {
+    color: #685a48;
+}
